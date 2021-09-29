@@ -14,27 +14,32 @@
             <h1>Logo</h1>
         </header>
         <div id="contenedor">
-            <form id="registroForm" action="registro.html" method="GET">
+            <form id="form-registro" action="registro.html" method="GET">
                 <h2>Registro</h2>
 
                 <div>
-                    <label for="username">Usename</label>
-                    <input id="username" name="userName" type="text">
+                    <label for="username">username</label>
+                    <input id="username" name="username" type="text">
                 </div>
 
                 <div>
-                    <label for="password">Contraseña</label>
-                    <input id="password" name="password" type="text">
+                    <label for="constrasena">Contraseña</label>
+                    <input id="constrasena" name="constrasena" type="text">
                 </div>
 
                 <div>
-                    <label for="pregunta">Pregunta de seguridad</label>
-                    <input id="pregunta" name="pregunta" type="text">
+                    <label for="preguntadeseguridad">Pregunta de seguridad</label>
+                    <select name="preguntadeseguridad" id="preguntadeseguridad">
+                        <option value="1">¿Cuál es su apellido paterno?.</option>
+                        <option value="2">Nombre de su primera mascota.</option>
+                        <option value="3">Nombre de su primer colegio/escuela.</option>
+                        <option value="4">Personaje de ficción favorito.</option>
+                    </select>
                 </div>
                 
                 <div>
-                    <label for="respuesta">Respuesta de seguridad</label>
-                    <input id="respuesta" name="respuesta" type="text">
+                    <label for="respuestadeseguridad">Respuesta de seguridad</label>
+                    <input id="respuestadeseguridad" name="respuestadeseguridad" type="text">
                 </div>
                 
                 <button id="btn-registrar">Registrar</button>
