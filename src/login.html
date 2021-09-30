@@ -11,24 +11,31 @@
 <body>
     <main>
         <header>
-            <h1>
-                Iniciar sesión
-            </h1>
+            <h1 class="logo">Iniciar sesión</h1>
         </header>
         <div id="contenedor">
             <form id="form-login" action="#" method="GET">
-    
-                <label for="username">Username</label>
-                <input id="username" name="username" type="text"/> <br>
-    
-                <label for="constrasena">Contraseña</label>
-                <input id="constrasena" name="constrasena" type="text"/> <br>
+                
+                <div id="entradas" class="entradas">
 
-                <input type="submit" id="btn-submit-form" value="Login"/>
-                  
+                    <div>
+                        <label for="username">Username</label>
+                        <input id="username" name="username" type="text"/> <br>
+                    </div>    
+
+                    <div>
+                        <label for="constrasena">Contraseña</label>
+                        <input id="constrasena" name="constrasena" type="text"/> <br>
+                    </div>
+
+                    <div id="boton" class="boton">
+                        <input type="submit" id="btn-submit-form" value="Login"/>
+                    </div>
+
+                </div>  
             </form>
         </div>
     </main>
 </body>
-<!-- <script type="module" src="js/main.js"></script> -->
+
 </html>
