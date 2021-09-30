@@ -11,42 +11,47 @@
 <body>
     <main>
         <header>
-            <h1>Logo</h1>
+            <h1 id="logo">Logo</h1>
         </header>
         <div id="contenedor">
             <form id="form-registro" action="login.html" method="GET">
-                <h2>Registro</h2>
+                <h3 id="tituloFormulario">Registro</h3>
 
-                <div>
-                    <label for="username">Username</label>
-                    <input id="username" name="username" type="text">
-                </div>
+                <div id="entradas">
+                    <div>
+                        <label for="username">Username</label>
+                        <input id="username" name="username" type="text">
+                    </div>
 
-                <div>
-                    <label for="contrasena">Contraseña</label>
-                    <input id="contrasena" name="contrasena" type="text">
-                </div>
+                    <div>
+                        <label for="contrasena">Contraseña</label>
+                        <input id="contrasena" name="contrasena" type="text">
+                    </div>
 
-                <div>
-                    <label for="preguntadeseguridad">Pregunta de seguridad</label>
-                    <select name="preguntadeseguridad" id="preguntadeseguridad">
-                        <option value="1">¿Cuál es su apellido paterno?.</option>
-                        <option value="2">Nombre de su primera mascota.</option>
-                        <option value="3">Nombre de su primer colegio/escuela.</option>
-                        <option value="4">Personaje de ficción favorito.</option>
-                    </select>
+                    <div>
+                        <label for="preguntadeseguridad">Pregunta de seguridad</label>
+                        <select name="preguntadeseguridad" id="preguntadeseguridad">
+                            <option value="1">¿Cuál es su apellido paterno?.</option>
+                            <option value="2">Nombre de su primera mascota.</option>
+                            <option value="3">Nombre de su primer colegio/escuela.</option>
+                            <option value="4">Personaje de ficción favorito.</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label for="respuestadeseguridad">Respuesta de seguridad</label>
+                        <input id="respuestadeseguridad" name="respuestadeseguridad" type="text">
+                    </div>
+                    
+                    <div id="boton">
+                        <button id="btn-registrar">Registrarse</button>
+                    </div>
+
+                    <div id="link">
+                        <a id="enlace-login" href="login.html">Iniciar sesión</a>
+                    </div> 
+
                 </div>
-                
-                <div>
-                    <label for="respuestadeseguridad">Respuesta de seguridad</label>
-                    <input id="respuestadeseguridad" name="respuestadeseguridad" type="text">
-                </div>
-                
-                <button id="btn-registrar">Registrarse</button>
-                
-                <div>
-                    <a id="enlace-login" href="login.html">Iniciar sesión</a>
-                </div> 
             </form>
         </div>
     </main>
