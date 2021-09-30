@@ -21,7 +21,7 @@ header{
     /* margin-bottom: 1em; */
 }
 
-#logo{
+.logo{
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
@@ -34,7 +34,7 @@ header{
     padding: 1.5em 0 3em 0;
 }
 
-#form-registro{
+#form-registro, #form-login{
     border: 1px solid black;
     width:60%;
     margin-left: 1em;
@@ -69,10 +69,10 @@ header{
 #entradas input, select{
     width: 19em;
     border-radius: 5px;
-    background-color: #c4c4c4;
+    /* background-color: #c4c4c4; */
 }
 
-#boton{
+.boton{
     text-align: center;
     height: auto;
 }
@@ -84,6 +84,17 @@ header{
     background-color: #70e000;
     font-weight: 600;
     border-radius: 10px;
+    cursor: pointer;
+}
+
+#btn-submit-form{
+    width: 10em;
+    height: 2.5em;
+    /* margin-bottom: 2em; */
+    background-color: #70e000;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
 }
 
 #link{
