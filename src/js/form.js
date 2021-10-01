@@ -1,6 +1,10 @@
-import { userName } from "./variablesDeEntorno.js";
+import { userName, password } from "./variablesDeEntorno.js";
 import { checkUsername } from "./checkUsername.js";
-import { userNamePattern } from './regex.js'
+import { checkContrasena } from "./checkContrasena.js";
+import { userNamePattern, passPattern } from './regex.js'
 
 userName.setAttribute("required",'true');
+password.setAttribute("required", "true");
 checkUsername(userName, userNamePattern);
+checkContrasena(password, passPattern);
+
