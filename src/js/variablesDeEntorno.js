@@ -4,6 +4,7 @@ const obj       = Object.fromEntries(url);
 
 const userName = document.getElementById("username");
 const password = document.getElementById("contrasena");
+const question = document.getElementById("preguntadeseguridad");
 
 
-export { params, url, obj, userName, password };
+export { params, url, obj, userName, password, question };
